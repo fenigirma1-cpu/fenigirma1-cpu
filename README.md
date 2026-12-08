@@ -73,12 +73,29 @@ A voting application developed using PHP.
 
 ---
 
-## 📊 GitHub Statistics
+
+
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fenigirma1-cpu&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fenigirma1-cpu&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=fenigirma1-cpu&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Statistics" />
 </p>
+
+<h2 align="center">💻 Most Used Languages</h2>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=fenigirma1-cpu&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most Used Languages" />
+</p>
+
+<h2 align="center">🔥 Contribution Streak</h2>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=fenigirma1-cpu&theme=tokyonight&hide_border=true"
+    alt="GitHub contribution streak"
+  />
+</p>
+
 
 ---
 
